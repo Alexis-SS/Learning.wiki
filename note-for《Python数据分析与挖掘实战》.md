@@ -20,6 +20,10 @@
 `plt.figure()` #建立图像  
 `p = data.boxplot()` #画箱线图，直接使用DataFrame的方法  
 `x = p['fliers'][0].get_xdata()` #'flies'即为异常值标签  
+  
+  * 一致性分析  
+* 数据特征分析   
+  
  
 
 
